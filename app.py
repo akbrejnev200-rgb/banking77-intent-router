@@ -312,7 +312,7 @@ div[data-testid="stToolbar"] { display: none !important; }
 def load_assets():
     with open("best_model.pkl", "rb") as f:
         model = pickle.load(f)
-    with open("tfidf_vectorizer (1).pkl", "rb") as f:
+    with open("tfidf_vectorizer.pkl", "rb") as f:
         vectorizer = pickle.load(f)
     with open("label_map.pkl", "rb") as f:
         label_map = pickle.load(f)
